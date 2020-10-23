@@ -1,4 +1,4 @@
-# Usage
+## Usage
 ```js
 let Data = await Emo.Daily(GuildID, UserID);
 console.log(Data.Line);
