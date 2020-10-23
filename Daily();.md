@@ -9,6 +9,3 @@ No Cooldown By Default | You Need To Add It By YourSelf!
 
 # Response
 GuildID, UserID, AddedMoney, OldMoney, NewMoney, Line, TimeStamp
-
-# Preview
-Coming Soon!
