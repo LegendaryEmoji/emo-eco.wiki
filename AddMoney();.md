@@ -1,12 +1,10 @@
-## AddMoney();
-
-- Usage -
+## Usage
 ```js
 let Data = await Emo.AddMoney(GuildID, UserID, Amount);
 ```
 
-- Information -
+## Information
 No Extra Information Written.
 
-- Properties -
+## Properties
 GuildID, UserID, AddedMoney, OldMoney, NewMoney, Line, TimeStamp
