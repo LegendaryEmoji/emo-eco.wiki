@@ -1,11 +1,10 @@
 ## Usage
 ```js
 let Data = await Emo.Daily(GuildID, UserID);
-console.log(Data.Line);
 ```
 
-# Information
+## Information
 No Cooldown By Default | You Need To Add It By YourSelf!
 
-# Response
+## Properties
 GuildID, UserID, AddedMoney, OldMoney, NewMoney, Line, TimeStamp
